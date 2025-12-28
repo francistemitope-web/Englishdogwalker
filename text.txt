@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The English Dog Walker | Warsaw, Poland</title>
+
+  <!-- SEO -->
+  <meta name="description" content="The English Dog Walker – Friendly and reliable dog walking in Warsaw, Poland. English & Polish speaking. Trusted by locals and expats.">
+  <meta name="keywords" content="dog walker Warsaw, English dog walker, dog walking Poland, expat dog walker Warsaw">
+  <meta name="author" content="Francis Temitope">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f7f7;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #2f855a;
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.6em;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-top: 20px;
+      object-fit: cover;
+      border: 3px solid white;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #2f855a;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .cta {
+      background: #2f855a;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .cta a {
+      background: white;
+      color: #2f855a;
+      padding: 12px 24px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin: 10px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    form button {
+      background: #2f855a;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: 0;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #aaa;
+      font-size: 0.9em;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      font-size: 20px;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🐾 The English Dog Walker</h1>
+  <p>Friendly • Reliable • English & Polish Speaking</p>
+  <!-- Placeholder for your photo -->
+  <img src="francis-photo.jpg" alt="Francis Temitope">
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p><strong>English</strong></p>
+  <p>
+    I’m a professional chef and lifelong traveller who’s lived in more cities than I can count.
+    Along the way, I learned one important thing: people come and go… but dogs?
+    Dogs are loyal, honest, and always happy to see you.
+  </p>
+  <p>
+    That’s how The English Dog Walker was born.
+    I focus on trust, consistency, and making every walk the best part of your dog’s day.
+    Perfect for busy locals and expats who want reliable care and clear communication.
+  </p>
+  <p><strong>Polski</strong></p>
+  <p>
+    Jestem zawodowym szefem kuchni i podróżnikiem.
+    Po drodze nauczyłem się jednej rzeczy – ludzie bywają różni,
+    ale psy są zawsze lojalne i szczęśliwe, gdy Cię widzą.
+  </p>
+  <p>
+    Tak powstał The English Dog Walker.
+    Stawiam na zaufanie, regularność i spacery,
+    które są najlepszym momentem dnia dla Twojego psa.
+    Idealne dla lokalnych rodzin i obcokrajowców szukających jasnej komunikacji i spokojnej opieki.
+  </p>
+</section>
+
+<section>
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🐕 Dog Walking</h3>
+      <p>Solo or paired walks, tailored to your dog’s energy and personality.</p>
+    </div>
+    <div class="card">
+      <h3>🐶 Puppy Care</h3>
+      <p>Gentle walks, playtime, and routine support.</p>
+    </div>
+    <div class="card">
+      <h3>🏠 Pet Sitting Visits</h3>
+      <p>Feeding, company, and wellbeing checks at your home.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Pricing</h2>
+  <div class="grid">
+    <div class="card"><strong>30 min walk:</strong> from 40 PLN</div>
+    <div class="card"><strong>60 min walk:</strong> from 70 PLN</div>
+    <div class="card"><strong>Pet sitting visit:</strong> from 50 PLN</div>
+  </div>
+</section>
+
+<section>
+  <h2>Service Area</h2>
+  <p>Currently based in Warsaw — local neighbourhoods & city parks.</p>
+  <iframe 
+    src="https://www.google.com/maps?q=Warsaw,Poland&output=embed">
+  </iframe>
+</section>
+
+<section>
+  <h2>Book a Walk</h2>
+  <form action="https://formspree.io/f/mnqvnbkj" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="text" name="city" placeholder="City / Area">
+    <textarea name="message" rows="4" placeholder="Tell me about your dog 🐾"></textarea>
+    <button type="submit">Send Request</button>
+  </form>
+</section>
+
+<section class="cta">
+  <h2>Get in Touch</h2>
+  <p>Email: <strong>Francistemitope@gmail.com</strong></p>
+  <p>WhatsApp / Phone: <strong>+48 577 506 768</strong></p>
+  <a href="mailto:Francistemitope@gmail.com">Email Me</a>
+</section>
+
+<footer>
+  © 2025 The English Dog Walker | Warsaw, Poland
+</footer>
+
+<a class="whatsapp" href="https://wa.me/48577506768" target="_blank">💬</a>
